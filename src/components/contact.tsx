@@ -2,50 +2,51 @@ import { Facebook, Instagram, Linkedin } from "lucide-react";
 
 export function Contact() {
   return (
-    <section id="contact" className="mx-auto max-w-5xl px-6 text-center">
-      <h2 className="text-xl tracking-tight md:text-2xl text-sand">Parlons de votre projet.</h2>
-      <div className="mx-auto mt-8 max-w-md text-sm leading-relaxed text-ink-soft">
+    <section id="contact" className="mx-auto max-w-5xl px-6 text-center xl:max-w-site xl:px-0">
+      <h2 className="ms-type-h2 tracking-tight text-sand">Parlons de votre projet.</h2>
+      <div className="ms-type-body mx-auto text-sm leading-relaxed text-ink-soft md:mt-55 md:text-lg">
         <p>Chaque projet mérite une réflexion précise.</p> 
         <p className="text-sand">
-          Décrivez-moi votre besoin, je vous guiderai
-          vers une solution adaptée à votre espace et à vos usages.
+          Décrivez-moi votre besoin, je vous guiderai vers
         </p>
+        <p className="text-sand">une solution adaptée à votre espace et à vos usages.</p>
       </div>
 
-      <div className="mt-8 text-sm text-sand">
-        <a href="mailto:staels.mathilde@hotmail.com" className="block hover:text-clay">
-          staels.mathilde@hotmail.com
-        </a>
-        <a href="tel:0651710809" className="block hover:text-clay">
-          0651710809
-        </a>
-      </div>
+      <div className="mx-auto mt-8 w-[350px] text-left md:mt-55">
+        <div className="ms-type-secondary text-sm text-sand md:text-base">
+          <a href="mailto:staels.mathilde@hotmail.com" className="block hover:text-clay">
+            staels.mathilde@hotmail.com
+          </a>
+          <a href="tel:0651710809" className="block hover:text-clay">
+            0651710809
+          </a>
+        </div>
 
-      <div className="mt-5 flex justify-center gap-5 text-sand">
-        <a href="#contact" aria-label="LinkedIn" className="hover:text-clay">
-          <Linkedin className="h-5 w-5" />
-        </a>
-        <a href="#contact" aria-label="Facebook" className="hover:text-clay">
-          <Facebook className="h-5 w-5" />
-        </a>
-        <a href="#contact" aria-label="Instagram" className="hover:text-clay">
-          <Instagram className="h-5 w-5" />
-        </a>
-      </div>
-
-      <p className="mt-6 text-sm leading-relaxed text-sand">
+        <div className="mt-5 flex justify-start gap-5 text-sand">
+          <a href="#contact" aria-label="Instagram" className="hover:text-clay">
+            <Instagram className="h-10 w-10" />
+          </a>
+          <a href="#contact" aria-label="LinkedIn" className="hover:text-clay">
+            <Linkedin className="h-10 w-10" />
+          </a>
+          <a href="#contact" aria-label="Facebook" className="hover:text-clay">
+            <Facebook className="h-10 w-10" />
+          </a>
+        </div>
+        <p className="ms-type-secondary mt-6 text-sm leading-relaxed text-sand md:text-base">
         Basée à Prouvy
         <br />
         Interventions Hauts de France
       </p>
+      </div>
 
       <form
-        className="mt-12 space-y-3 text-left"
+        className="space-y-3 text-left md:mt-55 xl:mx-auto xl:max-w-[760px]"
         onSubmit={(e) => {
           e.preventDefault();
           const form = e.currentTarget;
           const data = new FormData(form);
-          window.location.href = `mailto:staels.mathilde@hotmail.com?subject=${encodeURIComponent(
+          window.location.href = `mailto:dufour.remi59@gmail.com?subject=${encodeURIComponent(
             `Projet — ${String(data.get("nom") ?? "")}`,
           )}&body=${encodeURIComponent(
             `${String(data.get("message") ?? "")}\n\n${String(data.get("nom") ?? "")}\n${String(
@@ -68,12 +69,12 @@ export function Contact() {
         />
         <button
           type="submit"
-          className="w-full border border-border bg-background py-3 text-sm tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground"
+          className="ms-type-button w-full border border-border bg-background py-3 tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground cursor-pointer"
         >
           <b>Discutons de votre projet</b>
         </button>
       </form>
-      <span className="mt-20 block h-px w-full bg-border" />
+      <span className="md:mt-145 block h-px w-full bg-border" />
     </section>
   );
 }

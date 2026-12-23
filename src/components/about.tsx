@@ -2,26 +2,24 @@ import portrait from "@/assets/ms-portrait.jpg";
 
 export function About() {
   return (
-    <section id="a-propos" className="mx-auto max-w-5xl px-6 pb-24">
+    <section id="a-propos" className="mx-auto max-w-5xl px-6 pb-24 md:pb-145 xl:max-w-site xl:px-0">
       <div className="flex items-center gap-6">
-        <h2 className="shrink-0 text-lg text-sand md:text-xl">À propos</h2>
+        <h2 className="ms-type-h2 shrink-0 text-xl text-sand md:text-3xl">À propos</h2>
         <span className="h-px flex-1 bg-border" />
       </div>
 
-      <h3 className="mt-14 text-lg tracking-tight md:text-xl">
+      <h3 className="mt-14 text-lg tracking-tight md:mt-145 md:text-3xl">
         Une approche sensible et structurée du design d'espace.
       </h3>
 
-      <div className="mt-10 flex flex-col gap-10 sm:flex-row">
+      <div className="mt-10 flex flex-col gap-10 sm:flex-row md:mt-55 md:mb-145">
         <img
           src={portrait}
           alt="Portrait de Mathilde Staels, designer d'espace"
           loading="lazy"
-          width={382}
-          height={384}
-          className="h-56 w-44 shrink-0 object-contain"
+          className="h-56 w-44 shrink-0 object-contain xl:h-[350px] xl:w-[310px] xl:mr-[80px]"
         />
-        <div className="space-y-6 text-sm leading-relaxed text-ink-soft md:text-base">
+        <div className="ms-type-body space-y-6 text-sm leading-relaxed text-ink-soft md:text-lg">
           <p>
             Designer d'espace et décoratrice d'intérieur, j'imagine et conçois des lieux où chaque
             détail est pensé avec précision.

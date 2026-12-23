@@ -58,10 +58,10 @@ export function BeforeAfter({
         />
       </div>
 
-      <span className="pointer-events-none absolute left-3 top-3 bg-overlay px-2 py-0.5 text-[11px] font-bold text-primary-foreground">
+      <span className="ms-type-caption pointer-events-none absolute left-3 top-3 bg-overlay px-2 py-0.5 text-[11px] font-bold text-primary-foreground">
         AVANT
       </span>
-      <span className="pointer-events-none absolute right-3 top-3 bg-overlay px-2 py-0.5 text-[11px] font-bold text-primary-foreground">
+      <span className="ms-type-caption pointer-events-none absolute right-3 top-3 bg-overlay px-2 py-0.5 text-[11px] font-bold text-primary-foreground">
         APRÈS
       </span>
 
