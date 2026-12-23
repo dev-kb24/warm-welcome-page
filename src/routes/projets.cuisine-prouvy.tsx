@@ -36,13 +36,13 @@ function CuisineProuvy() {
     <div className="min-h-screen bg-background text-ink">
       <Header active="/particuliers" />
 
-      <section className="mx-auto max-w-5xl px-6 pt-8">
+      <section className="mx-auto max-w-5xl px-6 pt-8 md:pt-145 xl:max-w-site xl:px-0">
         <div className="flex items-center gap-6">
-          <h1 className="shrink-0 text-2xl text-ink-soft md:text-5xl">Cuisine Prouvy</h1>
+          <h1 className="ms-type-h1 shrink-0 text-2xl text-ink-soft md:text-6xl">Cuisine Prouvy</h1>
           <span className="h-px flex-1 bg-border" />
         </div>
 
-        <p className="mx-auto mt-10 max-w-3xl text-center text-lg leading-relaxed text-steel md:text-xl">
+        <p className="ms-type-intro mx-auto mt-10 max-w-3xl text-center text-lg leading-relaxed text-steel md:mt-55 md:text-2xl">
           MS Reflect est intervenu sur cette cuisine à Prouvy afin de transformer une cuisine
           vieillissante et peu fonctionnelle en un espace plus contemporain, chaleureux et adapté au
           quotidien de ses occupants.
@@ -52,21 +52,21 @@ function CuisineProuvy() {
           before={cuisineAvant}
           after={cuisine}
           alt="Cuisine à Prouvy"
-          className="mt-16 aspect-[4/3] w-full"
+          className="mx-auto mt-16 aspect-[4/3] w-full max-w-5xl md:mt-125 md:h-[var(--height-667)]"
         />
 
-        <p className="mx-auto mt-16 max-w-4xl text-center text-2xl leading-tight tracking-tight text-ink-soft md:text-4xl">
+        <p className="ms-type-h2 mx-auto mt-16 max-w-4xl text-center text-2xl leading-tight tracking-tight text-ink-soft md:mt-125 md:text-5xl">
           D'une cuisine datée et peu chaleureuse à un espace de vie lumineux, fonctionnel et
           convivial.
         </p>
       </section>
 
-      <section className="mx-auto max-w-4xl px-6 py-24">
-        <div className="grid gap-12 sm:grid-cols-2">
+      <section className="mx-auto max-w-4xl px-6 py-24 md:py-125 xl:max-w-site xl:px-0">
+        <div className="grid gap-12 sm:grid-cols-2 md:gap-40">
           <div className="space-y-10 text-base md:text-xl">
             <div>
-              <h2 className="text-xl font-bold md:text-2xl">L'intention</h2>
-              <p className="mt-3 leading-relaxed text-ink-soft">
+              <h2 className="ms-type-h2 text-2xl font-bold md:text-4xl">L'intention</h2>
+              <p className="ms-type-body mt-3 leading-relaxed text-ink-soft md:text-xl">
                 Révéler le potentiel de cette cuisine en créant un espace plus contemporain et
                 chaleureux. Le projet s'est construit autour d'une palette naturelle associant le
                 bois, les tons clairs et une touche de bleu, choisie pour dynamiser l'ensemble et
@@ -75,8 +75,8 @@ function CuisineProuvy() {
             </div>
 
             <div>
-              <h2 className="text-xl font-bold md:text-2xl">Le parti pris</h2>
-              <ul className="mt-3 space-y-3 leading-relaxed text-ink-soft">
+              <h2 className="ms-type-h2 text-2xl font-bold md:text-4xl">Le parti pris</h2>
+              <ul className="ms-type-body mt-3 space-y-3 leading-relaxed text-ink-soft md:text-xl">
                 <li>
                   · Apporter du caractère grâce à un mur d'accent bleu, créant un contraste élégant
                   avec les façades bois et les matériaux minéraux.
@@ -93,8 +93,8 @@ function CuisineProuvy() {
             </div>
 
             <div>
-              <h2 className="text-xl font-bold md:text-2xl">Le résultat</h2>
-              <p className="mt-3 leading-relaxed text-ink-soft">
+              <h2 className="ms-type-h2 text-2xl font-bold md:text-4xl">Le résultat</h2>
+              <p className="ms-type-body mt-3 leading-relaxed text-ink-soft md:text-xl">
                 Une cuisine transformée, lumineuse et harmonieuse, où le bleu apporte une signature
                 visuelle forte et souligne avec subtilité l'élégance du bois et des finitions choisies.
               </p>
@@ -103,7 +103,7 @@ function CuisineProuvy() {
 
           <div className="space-y-12">
             <Brackets variant="diagonal">
-              <div className="space-y-4 px-8 py-8 text-base md:text-lg">
+              <div className="ms-type-secondary space-y-4 px-8 py-8 text-base md:text-xl">
                 <Fiche label="Type" value="Maison" />
                 <Fiche label="Mission" value="Rénovation & aménagement" />
                 <Fiche label="Surface" value="Cuisine" />
@@ -123,38 +123,38 @@ function CuisineProuvy() {
       </section>
 
 
-    <div className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-4 sm:flex-row">
+    <div className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-4 sm:flex-row md:gap-40 md:py-125 xl:max-w-site xl:px-0">
         <img
           src={cuisine}
           alt="Cuisine rénovée à Prouvy"
           loading="lazy"
-          className="aspect-[4/3] min-w-0 flex-1 object-cover"
+          className="aspect-[4/3] min-w-0 flex-1 object-cover md:h-[var(--height-315)]"
         />
         <img
           src={cuisineEvier}
           alt="Évier et plan de travail de la cuisine rénovée"
           loading="lazy"
-          className="aspect-[4/3] min-w-0 flex-1 object-cover"
+          className="aspect-[4/3] min-w-0 flex-1 object-cover md:h-[var(--height-315)]"
         />
         <img
           src={cuisineVue}
           alt="Vue d'ensemble de la cuisine rénovée"
           loading="lazy"
-          className="aspect-[4/3] min-w-0 flex-1 object-cover"
+          className="aspect-[4/3] min-w-0 flex-1 object-cover md:h-[var(--height-315)]"
         />
       </div>
 
 
-      <section className="mx-auto max-w-4xl px-6 pb-24 text-center">
-        <h2 className="text-2xl tracking-tight md:text-3xl">
+      <section className="mx-auto max-w-4xl px-6 pb-24 text-center md:pb-145">
+        <h2 className="ms-type-h2 text-3xl tracking-tight md:text-5xl">
           Vous souhaitez rénover ou optimiser votre intérieur ?
         </h2>
-        <p className="mt-4 text-base leading-relaxed text-ink-soft md:text-lg">
+        <p className="ms-type-secondary mt-4 text-base leading-relaxed text-ink-soft md:text-xl">
           MS Reflect vous accompagne dans la transformation de vos espaces.
         </p>
         <a
           href="/#contact"
-          className="mx-auto mt-10 block max-w-md border border-border bg-background py-3 text-base font-bold tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground md:text-lg"
+          className="ms-type-button mx-auto mt-10 block max-w-md border border-border bg-background py-3 text-base font-bold tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground md:mt-125 md:text-xl"
         >
           Discuter de votre projet
         </a>
