@@ -43,6 +43,7 @@
  */
 
 @theme inline {
+  --container-site: min(75rem, calc(100% - 15rem));
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -50,6 +51,15 @@
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
+  --spacing-30: 30px;
+  --spacing-40: 40px;
+  --spacing-55: 55px;
+  --spacing-125: 125px;
+  --spacing-145: 145px;
+  --height-315: 315px;
+  --height-390: 390px;
+  --height-432: 432px;
+  --height-667: 667px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -117,7 +127,7 @@
   --ring: oklch(0.6302 0.03 83.49);
 
   --ink: oklch(0.3701 0.015 79.66);
-  --ink-soft: oklch(0.4482 0.0161 97.71);
+  --ink-soft: var(--steel);
   --sand: oklch(0.7364 0.0354 81.93);
   --clay: oklch(0.6302 0.03 83.49);
   --steel: oklch(0.4482 0.0161 97.71);
@@ -232,4 +242,60 @@
   background-image: linear-gradient(oklch(1 0 0 / 88%), oklch(1 0 0 / 88%)), url("./assets/fond-acier.jpg");
   background-position: center;
   background-size: cover;
+}
+
+@media (min-width: 1280px) {
+  .ms-type-h1,
+  .ms-type-h2,
+  .ms-type-intro,
+  .ms-type-body,
+  .ms-type-secondary,
+  .ms-type-button,
+  .ms-type-navigation,
+  .ms-type-caption,
+  .ms-type-legal {
+    font-family: var(--font-brand);
+    line-height: normal;
+  }
+
+  .ms-type-h1 {
+    font-size: 68px;
+    font-weight: 300;
+  }
+
+  .ms-type-h2 {
+    font-size: 43px;
+    font-weight: 300;
+  }
+
+  .ms-type-intro {
+    font-size: 30px;
+    font-weight: 300;
+  }
+
+  .ms-type-body {
+    font-size: 28px;
+    font-weight: 300;
+  }
+
+  .ms-type-secondary {
+    font-size: 24px;
+    font-weight: 300;
+  }
+
+  .ms-type-button {
+    font-size: 23px;
+    font-weight: 700;
+  }
+
+  .ms-type-navigation {
+    font-size: 23px;
+    font-weight: 300;
+  }
+
+  .ms-type-caption,
+  .ms-type-legal {
+    font-size: 18px;
+    font-weight: 300;
+  }
 }

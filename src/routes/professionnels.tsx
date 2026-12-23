@@ -33,20 +33,18 @@ function Professionnels() {
       <Header active="/professionnels" />
 
       {/* Hero */}
-      <section className="mx-auto max-w-5xl px-6">
-        <div className="mx-auto max-w-3xl">
+      <section className="mx-auto max-w-5xl px-6 xl:max-w-site xl:px-0">
+        <div className="mx-auto max-w-5xl xl:max-w-[800px]">
           <Brackets>
             <div className="relative overflow-hidden">
               <img
                 src={proHero}
                 alt="Bureau professionnel aux tons chauds aménagé par MS Reflect"
-                width={1584}
-                height={672}
-                className="h-64 w-full object-cover md:h-80"
+                className="h-80 w-full object-cover md:h-[var(--height-432)]"
               />
               <span className="pointer-events-none absolute inset-0 bg-sand/25" />
               <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
-                <h1 className="text-2xl leading-snug tracking-tight text-primary-foreground drop-shadow-[0_1px_6px_oklch(0_0_0/45%)] md:text-4xl">
+                <h1 className="ms-type-h1 text-3xl leading-snug tracking-tight text-primary-foreground drop-shadow-[0_1px_6px_oklch(0_0_0/45%)] md:text-5xl">
                   <span className="block">Des lieux conçus</span>
                   <span className="block">pour allier fonctionnalité</span>
                   <span className="block">et attractivité.</span>
@@ -56,26 +54,22 @@ function Professionnels() {
           </Brackets>
         </div>
 
-        <div className="mx-auto mt-16 max-w-xl text-center">
-          <p className="text-base leading-relaxed md:text-lg">
-            L'aménagement de votre commerce
-            <br />
-            ou de vos bureaux influence directement :
+        <div className="mx-auto mt-16 max-w-3xl text-center md:mt-145">
+          <p className="ms-type-intro text-lg leading-relaxed md:text-2xl">
+            L'aménagement de votre commerce ou de vos bureaux influence directement :
           </p>
-          <p className="mt-3 leading-loose text-ink-soft">
-            · l'expérience client
-            <br />
-            · la perception de votre marque
-            <br />· la productivité des équipes
-          </p>
-          <p className="mt-10 text-lg italic text-sand md:text-xl">
-            Je conçois des environnements professionnels alignés
-            <br />
-            avec votre positionnement, vos usages et vos objectifs.
+          <div className="ms-type-secondary mt-6 space-y-2 text-lg leading-relaxed text-ink-soft md:mt-55 md:text-2xl">
+            <p>· l'expérience client</p>
+            <p>· la perception de votre marque</p>
+            <p>· la productivité des équipes</p>
+          </div>
+          <p className="ms-type-body mt-14 text-xl italic leading-relaxed text-sand md:mt-55 md:text-3xl">
+            Je conçois des environnements professionnels alignés avec votre positionnement,
+            vos usages et vos objectifs.
           </p>
           <a
             href="/#contact"
-            className="mt-10 block border border-border bg-background py-3 text-sm font-medium tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground"
+            className="ms-type-button mt-10 block border border-border bg-background py-3 text-base font-bold tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground md:mt-55 md:text-xl"
           >
             Échanger sur votre projet
           </a>
@@ -83,9 +77,9 @@ function Professionnels() {
       </section>
 
       {/* Travaux */}
-      <section className="mx-auto max-w-4xl px-6 py-24">
+      <section className="mx-auto max-w-4xl px-6 py-24 md:pt-145 md:pb-145 xl:max-w-site xl:px-0">
         <div className="flex items-center gap-6">
-          <h2 className="shrink-0 text-lg text-ink-soft md:text-xl">Chantier en cours...</h2>
+          <h2 className="ms-type-h2 shrink-0 text-3xl text-ink-soft md:text-5xl">Chantier en cours...</h2>
           <span className="h-px flex-1 bg-border" />
         </div>
       </section>

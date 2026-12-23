@@ -41,8 +41,8 @@ function Particuliers() {
       <Header active="/particuliers" />
 
       {/* Hero */}
-      <section className="mx-auto max-w-5xl px-6">
-        <div className="mx-auto max-w-3xl">
+      <section className="mx-auto max-w-5xl px-6 xl:max-w-site xl:px-0">
+        <div className="mx-auto max-w-5xl xl:max-w-[800px]">
           <Brackets>
             <div className="relative overflow-hidden">
               <img
@@ -50,55 +50,56 @@ function Particuliers() {
                 alt="Salon lumineux aménagé par MS Reflect"
                 width={1376}
                 height={768}
-                className="h-64 w-full object-cover md:h-80"
+                className="h-80 w-full object-cover md:h-[var(--height-432)]"
               />
               <span className="pointer-events-none absolute inset-0 bg-sand/25" />
               <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
-                <h1 className="text-2xl leading-snug tracking-tight text-primary-foreground drop-shadow-[0_1px_6px_oklch(0_0_0/45%)] md:text-4xl">
-                  <span className="block">Des espaces pensés</span>
-                  <span className="block">pour améliorer votre quotidien</span>
+                <h1 className="ms-type-h1 text-3xl leading-snug tracking-tight text-primary-foreground drop-shadow-[0_1px_6px_oklch(0_0_0/45%)] md:text-5xl">
+                  <span className="block">
+                    Des espaces pensés<span className="hidden xl:inline"> pour</span>
+                  </span>
+                  <span className="block">
+                    <span className="xl:hidden">pour </span>améliorer votre quotidien
+                  </span>
                 </h1>
               </div>
             </div>
           </Brackets>
         </div>
 
-        <div className="mx-auto mt-16 max-w-xl text-center">
-          <p className="text-base leading-relaxed md:text-lg">
+        <div className="mx-auto mt-16 max-w-3xl text-center md:mt-145">
+          <p className="ms-type-intro text-lg leading-relaxed md:text-2xl">
             L'aménagement de votre intérieur influence directement :
           </p>
-          <p className="mt-3 leading-loose text-ink-soft">
-            · votre qualité de vie
-            <br />
-            · votre bien-être au quotidien
-            <br />· la valorisation de votre bien
-          </p>
-          <p className="mt-10 text-lg italic text-sand md:text-xl">
-            Je conçois des espaces de vie fonctionnels,
-            <br />
-            esthétiques et pensés pour durer.
+          <div className="ms-type-secondary mt-6 space-y-2 text-lg leading-relaxed text-ink-soft md:mt-55 md:text-2xl">
+            <p>· votre qualité de vie</p>
+            <p>· votre bien-être au quotidien</p>
+            <p>· la valorisation de votre bien</p>
+          </div>
+          <p className="ms-type-body mt-14 text-xl italic leading-relaxed text-sand md:mt-55 md:text-3xl">
+            Je conçois des espaces de vie fonctionnels, esthétiques et pensés pour durer.
           </p>
           <a
             href="/#contact"
-            className="mt-10 block border border-border bg-background py-3 text-sm font-medium tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground"
+            className="ms-type-button mt-10 block border border-border bg-background py-3 text-base font-bold tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground md:mt-55 md:text-xl"
           >
             Parler de votre projet
           </a>
-          <p className="mt-4 text-xs font-medium tracking-wide text-ink-soft">
+          <p className="ms-type-secondary mt-4 text-base font-bold tracking-wide text-ink-soft md:mt-55 md:text-xl">
             Appartement · Maison · Investissement locatif
           </p>
         </div>
       </section>
 
       {/* Travaux */}
-      <section className="mx-auto max-w-4xl px-6 py-24">
+      <section className="mx-auto max-w-4xl px-6 py-24 md:pt-145 md:pb-145 xl:max-w-site xl:px-0">
         <div className="flex items-center gap-6">
-          <h2 className="shrink-0 text-lg text-ink-soft md:text-xl">Travaux</h2>
+          <h2 className="ms-type-h2 shrink-0 text-xl text-ink-soft md:text-3xl">Travaux</h2>
           <span className="h-px flex-1 bg-border" />
         </div>
 
         {/* Famars */}
-        <div className="mt-14 grid gap-2 sm:grid-cols-2">
+        <div className="mt-14 grid gap-2 sm:grid-cols-2 md:mt-30">
           <img
             src={famars1}
             alt="Cage d'escalier avec suspensions colorées, Famars"
@@ -111,25 +112,25 @@ function Particuliers() {
             <img src={famars4} alt="Chambre d'enfant accent terracotta" loading="lazy" className="w-full object-cover" />
           </div>
         </div>
-        <div className="mt-6 max-w-2xl">
-          <h3 className="font-medium">Ensemble étage et entrée, Famars</h3>
-          <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+        <div className="mt-6 max-w-4xl">
+          <h3 className="text-2xl font-medium md:text-4xl text-ink">Ensemble étage et entrée, Famars</h3>
+          <p className="ms-type-body mt-4 text-lg leading-relaxed text-ink-soft md:text-2xl">
             Une palette de couleurs pensée comme un fil conducteur entre les espaces, où chaque
             chambre affirme sa personnalité tout en s'inscrivant dans une harmonie globale.
           </p>
           <Link
             to="/projets/maison-famars"
-            className="mt-2 inline-block text-sm text-ink hover:text-clay"
+            className="ms-type-secondary mt-4 inline-block text-lg font-bold text-ink decoration-1 underline-offset-4 hover:text-clay md:text-2xl"
           >
             ⤷ Voir le projet
           </Link>
         </div>
 
-        <div className="mx-auto mt-20 max-w-2xl text-center">
-          <h3 className="text-xl tracking-tight md:text-2xl">
+        <div className="mx-auto mt-20 max-w-4xl text-center md:mt-125">
+          <h3 className="ms-type-h2 text-3xl tracking-tight md:text-5xl text-ink">
             Une approche sensible et structurée du design d'espace.
           </h3>
-          <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+          <p className="ms-type-body mt-6 text-lg leading-relaxed text-ink-soft md:text-2xl">
             Chaque projet est pensé dans sa globalité : volumes, circulation, lumière et usages.
             <br />
             Objectif : créer des espaces à la fois cohérents, confortables et durables.
@@ -137,7 +138,7 @@ function Particuliers() {
         </div>
 
         {/* Cuisine / Studio */}
-        <div className="mt-16 grid gap-10 sm:grid-cols-2">
+        <div className="mt-16 grid gap-10 sm:grid-cols-2 md:mt-125">
           <ProjectCard
             src={cuisine}
             alt="Cuisine contemporaine en bois, Prouvy"
@@ -154,26 +155,26 @@ function Particuliers() {
       </section>
 
       {/* Offres */}
-      <section className="mx-auto max-w-4xl px-6 pb-24">
+      <section className="mx-auto max-w-4xl px-6 pb-24 md:pb-145 xl:max-w-site xl:px-0">
         <div className="flex items-center gap-6">
-          <h2 className="shrink-0 text-lg text-ink-soft md:text-xl">Offres particuliers</h2>
+          <h2 className="ms-type-h2 shrink-0 text-2xl text-ink-soft md:text-4xl font-bold">Offres particuliers</h2>
           <span className="h-px flex-1 bg-border" />
         </div>
 
-        <h3 className="mt-16 text-center text-xl tracking-tight md:text-2xl">
+        <h3 className="ms-type-h2 mt-16 text-center text-2xl text-steel tracking-tight md:mt-145 md:text-4xl">
           Un accompagnement adapté à votre projet.
         </h3>
 
-        <div className="mt-12 max-w-2xl">
-          <h4 className="font-medium">Chaque projet est unique.</h4>
-          <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+        <div className="mt-12 max-w-2xl md:mt-125">
+          <h4 className="text-lg font-bold text-ink md:text-2xl">Chaque projet est unique.</h4>
+          <p className="ms-type-body mt-3 text-base leading-relaxed text-ink-soft md:text-xl">
             MS Reflect propose différents niveaux d'accompagnement, selon vos besoins et votre
             budget.
           </p>
         </div>
 
         {/* Conseil */}
-        <div className="mt-16 grid items-start gap-10 sm:grid-cols-2">
+        <div className="mt-16 grid items-start gap-10 sm:grid-cols-2 md:mt-125">
           <Offer
             title="Conseil & optimisation"
             intro="Améliorer votre intérieur sans engager de gros travaux."
@@ -193,7 +194,7 @@ function Particuliers() {
         </div>
 
         {/* Conception */}
-        <div className="mx-auto mt-20 max-w-md">
+        <div className="mx-auto mt-20 max-w-xl md:mt-125">
           <Brackets>
             <div className="px-10 py-10">
               <Offer
@@ -211,7 +212,7 @@ function Particuliers() {
         </div>
 
         {/* Accompagnement */}
-        <div className="mt-20 grid items-start gap-10 sm:grid-cols-2">
+        <div className="mt-20 grid items-start gap-10 sm:grid-cols-2 md:mt-125">
           <img
             src={offreGlobal}
             alt="Dossier de projet et échantillons de matériaux"
@@ -232,7 +233,7 @@ function Particuliers() {
 
         <a
           href="/#contact"
-          className="mx-auto mt-20 block max-w-md border border-border bg-background py-3 text-center text-sm font-medium tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground"
+          className="ms-type-button mx-auto mt-20 block max-w-md border border-border bg-background py-3 text-center text-base font-bold tracking-wide text-ink transition-colors hover:bg-clay hover:text-primary-foreground md:mt-145 md:text-xl"
         >
           Parlons de votre projet.
         </a>
