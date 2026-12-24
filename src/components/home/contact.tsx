@@ -74,7 +74,6 @@ export function Contact() {
           <b>Discutons de votre projet</b>
         </button>
       </form>
-      <span className="md:mt-145 block h-px w-full bg-border" />
     </section>
   );
 }
