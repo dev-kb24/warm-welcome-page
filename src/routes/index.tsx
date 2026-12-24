@@ -1,11 +1,11 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { About } from "@/components/about";
-import { Contact } from "@/components/contact";
+import { createFileRoute } from "@tanstack/react-router";
+import { About } from "@/components/home/about";
+import { Contact } from "@/components/home/contact";
 import { Footer } from "@/components/footer";
-import { Hero } from "@/components/hero";
+import { Hero } from "@/components/home/hero";
 import { Header } from "@/components/header";
-import { Method } from "@/components/method";
-import { Usages } from "@/components/usages";
+import { Method } from "@/components/home/method";
+import { Usages } from "@/components/home/usages";
 
 export const Route = createFileRoute("/")({
   head: () => ({

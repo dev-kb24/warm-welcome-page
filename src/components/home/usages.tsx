@@ -1,4 +1,4 @@
-import { CategoryCard } from "@/components/category-card";
+import { CategoryCard } from "@/components/home/category-card";
 import catPro from "@/assets/cat-pro.jpg";
 import catPart from "@/assets/cat-part.jpg";
 
